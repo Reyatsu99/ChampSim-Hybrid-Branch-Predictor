@@ -1,0 +1,34 @@
+# Compiled Object files
+*.slim
+*.o
+*.ko
+*.obj
+*.elf
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# ChampSim specific
+bin/
+build/
+obj/
+*.d
+
+# Python / Tests
+.pytest_cache/
+__pycache__/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Results (optional - keep them if you want to share results)
+# results/*.csv
